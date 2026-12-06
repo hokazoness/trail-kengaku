@@ -1,10 +1,10 @@
 window.KENGAKU = {
  "title": "石割山 登山道整備の記録",
- "version": "6e781a0ccd",
+ "version": "bc41034d76",
  "set": "試し",
  "kind": "見学",
  "trial": false,
- "built": "2026-12-06 07:44",
+ "built": "2026-12-06 07:57",
  "sites": [
   {
    "no": 1,
